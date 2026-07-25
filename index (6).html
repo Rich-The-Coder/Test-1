@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Test Prep Plus LLC | ACT · SAT · TEAS · Algebra 1 EOC · GED Tutoring in Florida</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy: #16233F;
+    --navy-light: #24365C;
+    --navy-pale: #E8ECF4;
+    --gold: #C9973D;
+    --gold-light: #E8C878;
+    --gold-pale: #F5E7C8;
+    --cream: #FBF6EC;
+    --cream-dark: #F1E7D2;
+    --ink: #1C1B18;
+    --ink-soft: #55524B;
+    --white: #FFFFFF;
+    --line: rgba(22,35,63,0.14);
+    --shadow: 0 20px 50px -25px rgba(22,35,63,0.35);
+    --radius: 14px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--cream);
+    color:var(--ink);
+    font-family:'Inter',sans-serif;
+    font-size:16px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4{
+    font-family:'Fraunces',serif;
+    color:var(--navy);
+    margin:0;
+    font-weight:600;
+    letter-spacing:-0.01em;
+  }
+  .eyebrow{
+    font-family:'IBM Plex Mono',monospace;
+    text-transform:uppercase;
+    letter-spacing:0.14em;
+    font-size:12px;
+    font-weight:600;
+    color:var(--gold);
+  }
+  a{color:inherit;}
+  img,svg{display:block;max-width:100%;}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px;}
+  button{font-family:'Inter',sans-serif;cursor:pointer;}
+  :focus-visible{outline:3px solid var(--gold);outline-offset:3px;}
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(251,246,236,0.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-row{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:16px 32px;max-width:1180px;margin:0 auto;
+  }
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;}
+  .brand-mark{width:42px;height:42px;flex-shrink:0;}
+  .brand-text{line-height:1.15;}
+  .brand-text .name{font-family:'Fraunces',serif;font-weight:600;font-size:19px;color:var(--navy);}
+  .brand-text .name .plus{color:var(--gold);}
+  .brand-text .sub{font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:0.13em;color:var(--ink-soft);text-transform:uppercase;}
+  nav.links{display:flex;gap:30px;font-size:14.5px;font-weight:500;}
+  nav.links a{text-decoration:none;color:var(--navy);position:relative;padding:4px 0;}
+  nav.links a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--gold);transition:width .25s ease;}
+  nav.links a:hover::after{width:100%;}
+  .header-cta{display:flex;align-items:center;gap:14px;}
+  .phone-pill{
+    display:flex;align-items:center;gap:8px;
+    background:var(--navy);color:var(--white);
+    padding:9px 16px;border-radius:999px;
+    font-family:'IBM Plex Mono',monospace;font-size:13.5px;font-weight:600;
+    text-decoration:none;white-space:nowrap;
+  }
+  .cart-btn{
+    position:relative;border:1.5px solid var(--navy);background:transparent;
+    border-radius:999px;padding:9px 14px;display:flex;align-items:center;gap:6px;
+    color:var(--navy);font-weight:600;font-size:14px;
+  }
+  .cart-count{
+    background:var(--gold);color:var(--navy);font-family:'IBM Plex Mono',monospace;
+    font-size:11px;font-weight:700;border-radius:999px;min-width:18px;height:18px;
+    display:flex;align-items:center;justify-content:center;padding:0 4px;
+  }
+  .burger{display:none;}
+
+  /* ---------- Hero ---------- */
+  .hero{position:relative;overflow:hidden;padding:76px 0 40px;}
+  .hero-grid{display:grid;grid-template-columns:1.1fr 0.9fr;gap:40px;align-items:center;}
+  .hero h1{font-size:clamp(34px,4.6vw,58px);line-height:1.04;margin-top:14px;}
+  .hero h1 em{font-style:italic;color:var(--gold);}
+  .hero p.lede{font-size:18px;color:var(--ink-soft);max-width:480px;margin-top:20px;}
+  .hero-actions{display:flex;gap:14px;margin-top:30px;flex-wrap:wrap;}
+  .btn{
+    display:inline-flex;align-items:center;gap:9px;
+    padding:14px 26px;border-radius:999px;font-weight:600;font-size:15px;
+    text-decoration:none;border:1.5px solid transparent;transition:transform .18s ease, box-shadow .18s ease;
+  }
+  .btn:hover{transform:translateY(-2px);}
+  .btn-primary{background:var(--navy);color:var(--white);box-shadow:var(--shadow);}
+  .btn-primary:hover{box-shadow:0 24px 46px -20px rgba(22,35,63,0.55);}
+  .btn-ghost{border-color:var(--navy);color:var(--navy);background:transparent;}
+  .btn-gold{background:var(--gold);color:var(--navy);}
+  .stat-row{display:flex;gap:34px;margin-top:44px;flex-wrap:wrap;}
+  .stat b{font-family:'Fraunces',serif;font-size:30px;color:var(--navy);display:block;}
+  .stat span{font-size:13px;color:var(--ink-soft);}
+
+  .hero-art{position:relative;aspect-ratio:1/1.05;}
+  .hero-art svg{width:100%;height:100%;}
+
+  /* ---------- Trust strip ---------- */
+  .trust-strip{background:var(--navy);padding:26px 0;}
+  .trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;}
+  .trust-item{display:flex;align-items:center;gap:12px;color:var(--cream);}
+  .trust-item .ic{
+    width:40px;height:40px;border-radius:50%;border:1.5px solid var(--gold);
+    display:flex;align-items:center;justify-content:center;flex-shrink:0;
+  }
+  .trust-item .ic svg{width:19px;height:19px;stroke:var(--gold-light);}
+  .trust-item span{font-size:13.5px;font-weight:500;line-height:1.25;}
+
+  /* ---------- Section shell ---------- */
+  section{padding:88px 0;}
+  .section-head{max-width:620px;margin-bottom:52px;}
+  .section-head h2{font-size:clamp(28px,3.4vw,40px);margin-top:12px;}
+  .section-head p{color:var(--ink-soft);margin-top:14px;font-size:16px;}
+  .center{text-align:center;margin-left:auto;margin-right:auto;}
+
+  /* ---------- Growth path / programs ---------- */
+  .programs{background:var(--white);}
+  .path-wrap{position:relative;margin:0 auto 64px;max-width:1000px;}
+  .path-wrap svg{width:100%;height:auto;}
+  .program-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;}
+  .program-card{
+    background:var(--cream);border:1px solid var(--line);border-radius:var(--radius);
+    padding:26px 20px;text-align:center;transition:transform .2s ease,border-color .2s ease;
+  }
+  .program-card:hover{transform:translateY(-5px);border-color:var(--gold);}
+  .program-card .badge{
+    width:52px;height:52px;border-radius:50%;background:var(--navy);color:var(--gold-light);
+    display:flex;align-items:center;justify-content:center;margin:0 auto 16px;
+    font-family:'Fraunces',serif;font-weight:600;font-size:16px;
+  }
+  .program-card h3{font-size:18px;}
+  .program-card p{font-size:13.5px;color:var(--ink-soft);margin-top:8px;min-height:56px;}
+  .program-card .lvl{
+    display:inline-block;margin-top:12px;font-family:'IBM Plex Mono',monospace;
+    font-size:11px;letter-spacing:0.06em;color:var(--navy);background:var(--navy-pale);
+    padding:4px 10px;border-radius:999px;
+  }
+
+  /* ---------- How it works ---------- */
+  .how{background:var(--cream-dark);}
+  .how-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;}
+  .how-card{position:relative;padding-top:8px;}
+  .how-num{font-family:'IBM Plex Mono',monospace;font-size:13px;color:var(--gold);font-weight:600;letter-spacing:0.08em;}
+  .how-card h3{font-size:19px;margin-top:10px;}
+  .how-card p{font-size:14px;color:var(--ink-soft);margin-top:8px;}
+  .how-line{position:relative;height:2px;background:var(--line);margin:34px 0 44px;}
+  .how-line::before,.how-line::after{content:"";position:absolute;top:50%;transform:translateY(-50%);width:8px;height:8px;border-radius:50%;background:var(--gold);}
+  .how-line::before{left:0;}
+  .how-line::after{right:0;}
+
+  /* ---------- Pricing / store ---------- */
+  .pricing{background:var(--white);}
+  .plan-tabs{display:flex;gap:10px;margin-bottom:36px;flex-wrap:wrap;}
+  .plan-tab{
+    border:1.5px solid var(--line);background:transparent;padding:9px 18px;border-radius:999px;
+    font-size:13.5px;font-weight:600;color:var(--ink-soft);
+  }
+  .plan-tab.active{background:var(--navy);border-color:var(--navy);color:var(--white);}
+  .plan-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+  .plan-card{
+    border:1px solid var(--line);border-radius:var(--radius);padding:32px 28px;
+    background:var(--cream);display:flex;flex-direction:column;position:relative;
+  }
+  .plan-card.featured{
+    background:var(--navy);color:var(--white);border-color:var(--navy);
+    box-shadow:var(--shadow);
+  }
+  .plan-card.featured h3, .plan-card.featured .eyebrow{color:var(--gold-light);}
+  .plan-card.featured .price, .plan-card.featured .price small{color:var(--white);}
+  .plan-card.featured ul li{border-color:rgba(255,255,255,0.16);}
+  .ribbon{
+    position:absolute;top:-12px;right:24px;background:var(--gold);color:var(--navy);
+    font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:700;letter-spacing:.05em;
+    padding:5px 12px;border-radius:999px;text-transform:uppercase;
+  }
+  .plan-card h3{font-size:21px;margin-top:6px;}
+  .price{font-family:'Fraunces',serif;font-size:42px;color:var(--navy);margin-top:16px;}
+  .price small{font-family:'Inter',sans-serif;font-size:13px;font-weight:500;color:var(--ink-soft);}
+  .plan-card ul{list-style:none;padding:0;margin:22px 0;flex:1;}
+  .plan-card ul li{
+    padding:10px 0;border-bottom:1px dashed var(--line);font-size:14px;
+    display:flex;gap:9px;align-items:flex-start;
+  }
+  .plan-card ul li svg{width:15px;height:15px;flex-shrink:0;margin-top:3px;stroke:var(--gold);}
+  .plan-card select{
+    width:100%;padding:11px 12px;border-radius:8px;border:1.5px solid var(--line);
+    background:var(--white);font-family:'Inter',sans-serif;font-size:13.5px;margin-bottom:12px;color:var(--ink);
+  }
+  .plan-card.featured select{background:rgba(255,255,255,0.08);border-color:rgba(255,255,255,0.3);color:var(--white);}
+  .plan-card.featured select option{color:var(--ink);}
+  .add-btn{
+    width:100%;padding:13px;border-radius:999px;border:none;background:var(--gold);
+    color:var(--navy);font-weight:700;font-size:14.5px;transition:transform .15s ease;
+  }
+  .add-btn:hover{transform:translateY(-2px);}
+  .plan-card.featured .add-btn{background:var(--gold-light);}
+
+  /* ---------- Testimonials ---------- */
+  .testimonials{background:var(--navy);color:var(--cream);}
+  .testimonials .section-head h2{color:var(--white);}
+  .testimonials .section-head p{color:rgba(251,246,236,0.75);}
+  .t-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+  .t-card{
+    background:var(--navy-light);border-radius:var(--radius);padding:28px 26px;
+    border:1px solid rgba(255,255,255,0.08);
+  }
+  .t-card p{font-family:'Fraunces',serif;font-style:italic;font-size:17px;line-height:1.5;color:var(--white);}
+  .t-foot{margin-top:20px;display:flex;align-items:center;gap:10px;}
+  .t-avatar{
+    width:36px;height:36px;border-radius:50%;background:var(--gold);color:var(--navy);
+    display:flex;align-items:center;justify-content:center;font-family:'Fraunces',serif;font-weight:700;font-size:14px;
+  }
+  .t-name{font-size:13.5px;font-weight:600;}
+  .t-role{font-size:12px;color:var(--gold-light);font-family:'IBM Plex Mono',monospace;}
+
+  /* ---------- About ---------- */
+  .about{background:var(--cream);}
+  .about-grid{display:grid;grid-template-columns:0.9fr 1.1fr;gap:56px;align-items:center;}
+  .about-art{aspect-ratio:4/5;border-radius:var(--radius);background:var(--gold-pale);position:relative;overflow:hidden;border:1px solid var(--line);}
+  .about-art svg{position:absolute;inset:0;width:100%;height:100%;}
+  .about ul{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:14px;}
+  .about ul li{display:flex;gap:12px;font-size:15px;}
+  .about ul li b{font-family:'Fraunces',serif;color:var(--navy);}
+
+  /* ---------- Contact ---------- */
+  .contact{background:var(--cream-dark);}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;}
+  .contact-info h2{font-size:clamp(26px,3vw,34px);}
+  .contact-info p{color:var(--ink-soft);margin-top:14px;max-width:420px;}
+  .info-line{display:flex;gap:12px;align-items:flex-start;margin-top:22px;font-size:14.5px;}
+  .info-line svg{width:18px;height:18px;stroke:var(--gold);flex-shrink:0;margin-top:2px;}
+  form.book{background:var(--white);border-radius:var(--radius);padding:32px;border:1px solid var(--line);}
+  .field{margin-bottom:16px;}
+  .field label{display:block;font-size:12.5px;font-weight:600;color:var(--navy);margin-bottom:6px;font-family:'IBM Plex Mono',monospace;letter-spacing:.03em;text-transform:uppercase;}
+  .field input, .field select, .field textarea{
+    width:100%;padding:12px 14px;border-radius:8px;border:1.5px solid var(--line);
+    font-family:'Inter',sans-serif;font-size:14.5px;background:var(--cream);color:var(--ink);
+  }
+  .field textarea{resize:vertical;min-height:80px;}
+  form.book .btn{width:100%;justify-content:center;margin-top:6px;border:none;}
+  .form-note{font-size:12px;color:var(--ink-soft);margin-top:12px;text-align:center;}
+  .success-box{display:none;text-align:center;padding:20px 0;}
+  .success-box svg{width:44px;height:44px;stroke:var(--gold);margin:0 auto 12px;}
+
+  /* ---------- Footer ---------- */
+  footer{background:var(--navy);color:rgba(251,246,236,0.8);padding:56px 0 28px;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px;}
+  .foot-brand{display:flex;align-items:center;gap:12px;margin-bottom:14px;}
+  .foot-brand .name{font-family:'Fraunces',serif;color:var(--white);font-size:18px;font-weight:600;}
+  footer p.desc{font-size:13.5px;max-width:280px;}
+  footer h4{color:var(--gold-light);font-size:13px;font-family:'IBM Plex Mono',monospace;letter-spacing:.06em;text-transform:uppercase;margin-bottom:14px;}
+  footer ul{list-style:none;padding:0;margin:0;display:grid;gap:10px;font-size:13.5px;}
+  footer ul a{text-decoration:none;}
+  footer ul a:hover{color:var(--gold-light);}
+  .foot-bottom{
+    margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,255,0.12);
+    display:flex;justify-content:space-between;font-size:12.5px;color:rgba(251,246,236,0.55);flex-wrap:wrap;gap:10px;
+  }
+
+  /* ---------- Cart drawer ---------- */
+  .overlay{position:fixed;inset:0;background:rgba(22,35,63,0.5);z-index:90;opacity:0;pointer-events:none;transition:opacity .25s ease;}
+  .overlay.open{opacity:1;pointer-events:auto;}
+  .drawer{
+    position:fixed;top:0;right:0;height:100%;width:400px;max-width:92vw;background:var(--white);
+    z-index:95;transform:translateX(100%);transition:transform .3s ease;display:flex;flex-direction:column;
+  }
+  .drawer.open{transform:translateX(0);}
+  .drawer-head{padding:22px 24px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;}
+  .drawer-head h3{font-size:19px;}
+  .drawer-close{background:none;border:none;font-size:22px;color:var(--navy);}
+  .drawer-items{flex:1;overflow-y:auto;padding:18px 24px;}
+  .cart-item{display:flex;justify-content:space-between;gap:10px;padding:14px 0;border-bottom:1px solid var(--line);}
+  .cart-item .ci-name{font-weight:600;font-size:14.5px;color:var(--navy);}
+  .cart-item .ci-meta{font-size:12.5px;color:var(--ink-soft);font-family:'IBM Plex Mono',monospace;margin-top:3px;}
+  .cart-item .remove{background:none;border:none;color:#a33;font-size:12px;margin-top:6px;text-decoration:underline;padding:0;}
+  .cart-empty{text-align:center;color:var(--ink-soft);padding:60px 10px;font-size:14px;}
+  .drawer-foot{padding:20px 24px;border-top:1px solid var(--line);}
+  .cart-total{display:flex;justify-content:space-between;font-family:'Fraunces',serif;font-size:20px;color:var(--navy);margin-bottom:14px;}
+  .checkout-form{display:none;}
+  .checkout-form.open{display:block;}
+
+  @media (max-width:980px){
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-art{max-width:320px;margin:0 auto;}
+    .trust-grid{grid-template-columns:repeat(2,1fr);}
+    .program-grid{grid-template-columns:repeat(2,1fr);}
+    .how-grid{grid-template-columns:repeat(2,1fr);}
+    .plan-grid{grid-template-columns:1fr;}
+    .t-grid{grid-template-columns:1fr;}
+    .about-grid{grid-template-columns:1fr;}
+    .contact-grid{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    nav.links{display:none;}
+  }
+  @media (max-width:560px){
+    .trust-grid{grid-template-columns:1fr 1fr;}
+    .program-grid{grid-template-columns:1fr 1fr;}
+    .how-grid{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+    .wrap{padding:0 20px;}
+    .nav-row{padding:14px 20px;}
+  }
+  @media (prefers-reduced-motion: reduce){
+    *{transition:none !important;animation:none !important;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header>
+  <div class="nav-row">
+    <a href="#top" class="brand">
+      <svg class="brand-mark" viewBox="0 0 64 64" fill="none">
+        <path d="M32 8 L32 30" stroke="#16233F" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M32 18 C24 14, 18 16, 16 22" stroke="#16233F" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+        <path d="M32 22 C40 18, 46 20, 48 26" stroke="#16233F" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+        <circle cx="16" cy="22" r="4" fill="#C9973D"/>
+        <circle cx="48" cy="26" r="4" fill="#C9973D"/>
+        <circle cx="32" cy="10" r="4" fill="#C9973D"/>
+        <path d="M14 34 Q32 26 50 34 L50 38 Q32 32 14 38 Z" fill="#16233F"/>
+        <path d="M14 38 Q32 32 50 38 L50 40 Q32 46 14 40 Z" fill="#C9973D"/>
+      </svg>
+      <span class="brand-text">
+        <span class="name">TEST PREP<span class="plus"> +</span></span><br>
+        <span class="sub">Educational Solutions LLC</span>
+      </span>
+    </a>
+    <nav class="links">
+      <a href="#programs">Programs</a>
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-cta">
+      <a class="phone-pill" href="tel:+18135531355">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E8C878" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        (813) 553-1355
+      </a>
+      <button class="cart-btn" id="cartOpenBtn" aria-label="Open cart">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#16233F" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<div id="top" class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Florida &middot; Grades 8&ndash;12 &amp; Adults</span>
+      <h1>Turn test anxiety into <em>test scores</em> you're proud of.</h1>
+      <p class="lede">One-on-one and small-group tutoring for the ACT, SAT, TEAS, Algebra 1 EOC, and GED &mdash; built by Florida educators who know exactly what these exams ask of your student.</p>
+      <div class="hero-actions">
+        <a href="#pricing" class="btn btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E8C878" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          Shop tutoring packages
+        </a>
+        <a href="#contact" class="btn btn-ghost">Book a free consult</a>
+      </div>
+      <div class="stat-row">
+        <div class="stat"><b>4.6&nbsp;pts</b><span>avg. ACT composite gain</span></div>
+        <div class="stat"><b>500+</b><span>students coached since 2016</span></div>
+        <div class="stat"><b>1:1</b><span>personalized session ratio</span></div>
+      </div>
+    </div>
+    <div class="hero-art">
+      <svg viewBox="0 0 420 440" fill="none">
+        <path d="M210 420 L210 230" stroke="#16233F" stroke-width="6" stroke-linecap="round"/>
+        <path d="M210 300 C160 270, 120 275, 95 235" stroke="#16233F" stroke-width="5" stroke-linecap="round" fill="none"/>
+        <path d="M210 260 C260 235, 300 240, 320 205" stroke="#16233F" stroke-width="5" stroke-linecap="round" fill="none"/>
+        <path d="M210 340 C170 320, 140 322, 120 295" stroke="#16233F" stroke-width="5" stroke-linecap="round" fill="none"/>
+        <path d="M210 320 C255 300, 285 302, 300 280" stroke="#16233F" stroke-width="5" stroke-linecap="round" fill="none"/>
+        <g>
+          <circle cx="95" cy="235" r="26" fill="#F5E7C8" stroke="#C9973D" stroke-width="2"/>
+          <text x="95" y="240" text-anchor="middle" font-family="IBM Plex Mono" font-size="12" font-weight="600" fill="#16233F">ACT</text>
+        </g>
+        <g>
+          <circle cx="320" cy="205" r="26" fill="#F5E7C8" stroke="#C9973D" stroke-width="2"/>
+          <text x="320" y="210" text-anchor="middle" font-family="IBM Plex Mono" font-size="12" font-weight="600" fill="#16233F">SAT</text>
+        </g>
+        <g>
+          <circle cx="120" cy="295" r="24" fill="#F5E7C8" stroke="#C9973D" stroke-width="2"/>
+          <text x="120" y="299" text-anchor="middle" font-family="IBM Plex Mono" font-size="10.5" font-weight="600" fill="#16233F">TEAS</text>
+        </g>
+        <g>
+          <circle cx="300" cy="280" r="24" fill="#F5E7C8" stroke="#C9973D" stroke-width="2"/>
+          <text x="300" y="284" text-anchor="middle" font-family="IBM Plex Mono" font-size="9.5" font-weight="600" fill="#16233F">ALG 1</text>
+        </g>
+        <g>
+          <circle cx="210" cy="215" r="24" fill="#F5E7C8" stroke="#C9973D" stroke-width="2"/>
+          <text x="210" y="219" text-anchor="middle" font-family="IBM Plex Mono" font-size="12" font-weight="600" fill="#16233F">GED</text>
+        </g>
+        <path d="M150 420 Q210 400 270 420" stroke="#C9973D" stroke-width="8" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </div>
+</div>
+
+<!-- ============ TRUST STRIP ============ -->
+<div class="trust-strip">
+  <div class="wrap trust-grid">
+    <div class="trust-item">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5"/></svg></span>
+      <span>Personalized<br>Tutoring</span>
+    </div>
+    <div class="trust-item">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg></span>
+      <span>Academic<br>Support</span>
+    </div>
+    <div class="trust-item">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span>
+      <span>Confidence<br>Building</span>
+    </div>
+    <div class="trust-item">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 15l4-5 4 3 5-7"/></svg></span>
+      <span>Proven<br>Results</span>
+    </div>
+  </div>
+</div>
+
+<!-- ============ PROGRAMS ============ -->
+<section id="programs" class="programs">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">What we teach</span>
+      <h2>Five exams. One approach that actually works.</h2>
+      <p>Every program starts with a real diagnostic, not a guess. From there we build a study plan around your student's actual gaps, not a generic curriculum.</p>
+    </div>
+    <div class="program-grid">
+      <div class="program-card">
+        <div class="badge">ACT</div>
+        <h3>ACT Prep</h3>
+        <p>Full-length practice tests, pacing strategy, and section-by-section review for English, Math, Reading &amp; Science.</p>
+        <span class="lvl">Grades 9&ndash;12</span>
+      </div>
+      <div class="program-card">
+        <div class="badge">SAT</div>
+        <h3>SAT Prep</h3>
+        <p>Digital SAT strategy, adaptive-section pacing, and targeted drills in Reading &amp; Writing plus Math.</p>
+        <span class="lvl">Grades 9&ndash;12</span>
+      </div>
+      <div class="program-card">
+        <div class="badge">TEAS</div>
+        <h3>TEAS Exam Prep</h3>
+        <p>Science, Math, Reading &amp; English/Language Usage tutoring for nursing and health-program applicants.</p>
+        <span class="lvl">Adults</span>
+      </div>
+      <div class="program-card">
+        <div class="badge">A1</div>
+        <h3>Algebra 1 EOC</h3>
+        <p>Florida Statewide Assessment review covering linear equations, functions, systems, and graphing.</p>
+        <span class="lvl">Grade 8&ndash;9</span>
+      </div>
+      <div class="program-card">
+        <div class="badge">GED</div>
+        <h3>GED Prep</h3>
+        <p>Reasoning Through Language Arts, Math, Science &amp; Social Studies &mdash; a full path to your diploma equivalency.</p>
+        <span class="lvl">Adults</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section id="how" class="how">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">The process</span>
+      <h2>How a program actually unfolds</h2>
+      <p>The same four steps, whether your student is prepping for the ACT next spring or a GED this fall.</p>
+    </div>
+    <div class="how-grid">
+      <div class="how-card">
+        <span class="how-num">STEP 01</span>
+        <h3>Diagnostic assessment</h3>
+        <p>A timed practice section shows us exactly where the points are being lost.</p>
+      </div>
+      <div class="how-card">
+        <span class="how-num">STEP 02</span>
+        <h3>Custom study plan</h3>
+        <p>We map a session-by-session plan around test date, target score, and schedule.</p>
+      </div>
+      <div class="how-card">
+        <span class="how-num">STEP 03</span>
+        <h3>1:1 or small-group tutoring</h3>
+        <p>Weekly sessions in person (Tampa Bay area) or live online, your choice.</p>
+      </div>
+      <div class="how-card">
+        <span class="how-num">STEP 04</span>
+        <h3>Full-length practice &amp; score check-ins</h3>
+        <p>Regular practice tests track real progress so the plan adjusts as your student improves.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRICING / STORE ============ -->
+<section id="pricing" class="pricing">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Packages &amp; pricing</span>
+      <h2>Choose a plan, pick your subject, add it to cart</h2>
+      <p>Every package includes materials and progress check-ins. Pick the program from the dropdown on any card.</p>
+    </div>
+
+    <div class="plan-grid">
+      <div class="plan-card" data-plan="Single Session" data-price="65">
+        <span class="eyebrow">Try it out</span>
+        <h3>Single Session</h3>
+        <div class="price">$65<small> / session</small></div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>60-minute 1:1 session</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Diagnostic review included</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>In-person or online</li>
+        </ul>
+        <select aria-label="Choose subject for Single Session">
+          <option value="ACT">ACT Prep</option>
+          <option value="SAT">SAT Prep</option>
+          <option value="TEAS">TEAS Exam Prep</option>
+          <option value="Algebra 1 EOC">Algebra 1 EOC</option>
+          <option value="GED">GED Prep</option>
+        </select>
+        <button class="add-btn">Add to cart</button>
+      </div>
+
+      <div class="plan-card featured" data-plan="5-Session Package" data-price="300">
+        <span class="ribbon">Most popular</span>
+        <span class="eyebrow">Best value</span>
+        <h3>5-Session Package</h3>
+        <div class="price">$300<small> &middot; save $25</small></div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Five 60-minute sessions</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Custom study plan &amp; materials</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>One full-length practice test</li>
+        </ul>
+        <select aria-label="Choose subject for 5-Session Package">
+          <option value="ACT">ACT Prep</option>
+          <option value="SAT">SAT Prep</option>
+          <option value="TEAS">TEAS Exam Prep</option>
+          <option value="Algebra 1 EOC">Algebra 1 EOC</option>
+          <option value="GED">GED Prep</option>
+        </select>
+        <button class="add-btn">Add to cart</button>
+      </div>
+
+      <div class="plan-card" data-plan="10-Session Intensive" data-price="550">
+        <span class="eyebrow">Full program</span>
+        <h3>10-Session Intensive</h3>
+        <div class="price">$550<small> &middot; save $100</small></div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Ten 60-minute sessions</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Two full-length practice tests</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>Priority scheduling before test date</li>
+        </ul>
+        <select aria-label="Choose subject for 10-Session Intensive">
+          <option value="ACT">ACT Prep</option>
+          <option value="SAT">SAT Prep</option>
+          <option value="TEAS">TEAS Exam Prep</option>
+          <option value="Algebra 1 EOC">Algebra 1 EOC</option>
+          <option value="GED">GED Prep</option>
+        </select>
+        <button class="add-btn">Add to cart</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="testimonials">
+  <div class="wrap">
+    <div class="section-head center">
+      <span class="eyebrow">Families &amp; students</span>
+      <h2>Results our students can point to</h2>
+    </div>
+    <div class="t-grid">
+      <div class="t-card">
+        <p>"My son's ACT score went from a 19 to a 25 in three months. His tutor knew exactly which sections to focus on."</p>
+        <div class="t-foot"><div class="t-avatar">M</div><div><div class="t-name">Melissa R.</div><div class="t-role">Parent, Wesley Chapel</div></div></div>
+      </div>
+      <div class="t-card">
+        <p>"I hadn't done algebra in fifteen years. The GED math sessions rebuilt my confidence one topic at a time."</p>
+        <div class="t-foot"><div class="t-avatar">D</div><div><div class="t-name">David T.</div><div class="t-role">GED Student</div></div></div>
+      </div>
+      <div class="t-card">
+        <p>"Passed the TEAS on my second attempt with a much stronger science score. Worth every session."</p>
+        <div class="t-foot"><div class="t-avatar">A</div><div><div class="t-name">Alyssa P.</div><div class="t-role">Nursing Applicant</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" class="about">
+  <div class="wrap about-grid">
+    <div class="about-art">
+      <svg viewBox="0 0 400 500" fill="none">
+        <rect width="400" height="500" fill="#F5E7C8"/>
+        <path d="M200 470 L200 260" stroke="#16233F" stroke-width="7" stroke-linecap="round"/>
+        <path d="M200 340 C150 310,110 315,85 275" stroke="#16233F" stroke-width="6" fill="none" stroke-linecap="round"/>
+        <path d="M200 300 C250 275,290 280,310 245" stroke="#16233F" stroke-width="6" fill="none" stroke-linecap="round"/>
+        <path d="M200 380 C160 360,130 362,110 335" stroke="#16233F" stroke-width="6" fill="none" stroke-linecap="round"/>
+        <path d="M200 360 C245 340,275 342,290 320" stroke="#16233F" stroke-width="6" fill="none" stroke-linecap="round"/>
+        <circle cx="200" cy="252" r="18" fill="#C9973D"/>
+        <circle cx="85" cy="275" r="15" fill="#C9973D"/>
+        <circle cx="310" cy="245" r="15" fill="#C9973D"/>
+        <circle cx="110" cy="335" r="13" fill="#C9973D"/>
+        <circle cx="290" cy="320" r="13" fill="#C9973D"/>
+        <path d="M120 470 Q200 445 280 470" stroke="#16233F" stroke-width="10" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div>
+      <span class="eyebrow">A division of Educational Solutions LLC</span>
+      <h2 style="margin-top:12px;font-size:clamp(26px,3.2vw,36px);">Florida-based, classroom-trained, tutoring-focused.</h2>
+      <p style="color:var(--ink-soft);margin-top:16px;font-size:16px;max-width:480px;">Test Prep Plus was founded by Florida educators who kept meeting the same student: bright, capable, and let down by a one-size-fits-all test prep class. We built the tutoring service we wished existed &mdash; small enough to know your name, structured enough to move your score.</p>
+      <ul>
+        <li><b>Certified educators</b> &mdash; every tutor has classroom or subject-matter teaching experience.</li>
+        <li><b>Serving Tampa Bay &amp; online</b> &mdash; in-person sessions locally, live video anywhere in Florida.</li>
+        <li><b>Grade 8 through adult learners</b> &mdash; from a first Algebra 1 EOC to a GED at 40.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="contact">
+  <div class="wrap contact-grid">
+    <div class="contact-info">
+      <span class="eyebrow">Get started</span>
+      <h2>Book a free 15-minute consult</h2>
+      <p>Tell us about your student's target exam and timeline. We'll recommend a package and answer any questions before you buy anything.</p>
+      <div class="info-line"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>(813) 553-1355</div>
+      <div class="info-line"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="m22 6-10 7L2 6"/></svg>hello@testprepplusllc.com</div>
+      <div class="info-line"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>Serving Tampa Bay, FL &amp; online statewide</div>
+    </div>
+
+    <form class="book" id="bookForm">
+      <div id="formFields">
+        <div class="field">
+          <label for="fname">Full name</label>
+          <input id="fname" type="text" required placeholder="Jordan Smith">
+        </div>
+        <div class="field">
+          <label for="femail">Email</label>
+          <input id="femail" type="email" required placeholder="jordan@email.com">
+        </div>
+        <div class="field">
+          <label for="fphone">Phone</label>
+          <input id="fphone" type="tel" required placeholder="(813) 555-0100">
+        </div>
+        <div class="field">
+          <label for="fprogram">Program of interest</label>
+          <select id="fprogram">
+            <option>ACT Prep</option>
+            <option>SAT Prep</option>
+            <option>TEAS Exam Prep</option>
+            <option>Algebra 1 EOC</option>
+            <option>GED Prep</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="fmsg">Anything we should know?</label>
+          <textarea id="fmsg" placeholder="Test date, current grade level, target score..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Request my free consult</button>
+        <p class="form-note">No payment required. A team member replies within one business day.</p>
+      </div>
+      <div class="success-box" id="formSuccess">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+        <h3 style="font-size:19px;">Request received</h3>
+        <p style="color:var(--ink-soft);font-size:14px;margin-top:8px;">Thanks &mdash; we'll call or email you within one business day to find the right fit.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <div class="foot-brand">
+        <svg width="34" height="34" viewBox="0 0 64 64" fill="none">
+          <path d="M32 8 L32 30" stroke="#E8C878" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M32 18 C24 14, 18 16, 16 22" stroke="#E8C878" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+          <path d="M32 22 C40 18, 46 20, 48 26" stroke="#E8C878" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+          <circle cx="16" cy="22" r="4" fill="#E8C878"/><circle cx="48" cy="26" r="4" fill="#E8C878"/><circle cx="32" cy="10" r="4" fill="#E8C878"/>
+        </svg>
+        <span class="name">Test Prep Plus</span>
+      </div>
+      <p class="desc">A division of Educational Solutions LLC. Learn. Grow. Succeed. &mdash; test prep tutoring for Florida students and adults, grade 8 through GED.</p>
+    </div>
+    <div>
+      <h4>Programs</h4>
+      <ul>
+        <li><a href="#programs">ACT Prep</a></li>
+        <li><a href="#programs">SAT Prep</a></li>
+        <li><a href="#programs">TEAS Exam Prep</a></li>
+        <li><a href="#programs">Algebra 1 EOC</a></li>
+        <li><a href="#programs">GED Prep</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#about">About us</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:+18135531355">(813) 553-1355</a></li>
+        <li><a href="mailto:hello@testprepplusllc.com">hello@testprepplusllc.com</a></li>
+        <li>Tampa Bay, Florida</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>&copy; 2026 Test Prep Plus LLC. All rights reserved.</span>
+    <span>A division of Educational Solutions LLC</span>
+  </div>
+</footer>
+
+<!-- ============ CART DRAWER ============ -->
+<div class="overlay" id="overlay"></div>
+<div class="drawer" id="drawer">
+  <div class="drawer-head">
+    <h3>Your cart</h3>
+    <button class="drawer-close" id="drawerClose" aria-label="Close cart">&times;</button>
+  </div>
+  <div class="drawer-items" id="drawerItems">
+    <div class="cart-empty" id="cartEmptyMsg">Your cart is empty. Browse packages to get started.</div>
+  </div>
+  <div class="drawer-foot">
+    <div class="cart-total"><span>Total</span><span id="cartTotal">$0</span></div>
+    <button class="btn btn-primary" style="width:100%;justify-content:center;border:none;" id="checkoutBtn">Proceed to checkout</button>
+
+    <div class="checkout-form" id="checkoutFormBox">
+      <div class="field"><label>Full name</label><input type="text" id="coName" required></div>
+      <div class="field"><label>Email</label><input type="email" id="coEmail" required></div>
+      <div class="field"><label>Phone</label><input type="tel" id="coPhone" required></div>
+      <button class="btn btn-gold" style="width:100%;justify-content:center;border:none;" id="coSubmit">Confirm order</button>
+      <p class="form-note">We'll email an invoice and secure payment link to finish checkout &mdash; no charge yet.</p>
+    </div>
+  </div>
+</div>
+
+<script>
+  // ---------------- Cart logic ----------------
+  let cart = [];
+
+  const cartCountEl = document.getElementById('cartCount');
+  const drawer = document.getElementById('drawer');
+  const overlay = document.getElementById('overlay');
+  const drawerItems = document.getElementById('drawerItems');
+  const cartEmptyMsg = document.getElementById('cartEmptyMsg');
+  const cartTotalEl = document.getElementById('cartTotal');
+  const checkoutBtn = document.getElementById('checkoutBtn');
+  const checkoutFormBox = document.getElementById('checkoutFormBox');
+
+  function openDrawer(){ drawer.classList.add('open'); overlay.classList.add('open'); }
+  function closeDrawer(){ drawer.classList.remove('open'); overlay.classList.remove('open'); checkoutFormBox.classList.remove('open'); checkoutBtn.style.display='block'; }
+
+  document.getElementById('cartOpenBtn').addEventListener('click', openDrawer);
+  document.getElementById('drawerClose').addEventListener('click', closeDrawer);
+  overlay.addEventListener('click', closeDrawer);
+
+  document.querySelectorAll('.plan-card .add-btn').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      const card = btn.closest('.plan-card');
+      const plan = card.dataset.plan;
+      const price = parseInt(card.dataset.price, 10);
+      const subject = card.querySelector('select').value;
+      cart.push({plan, subject, price});
+      renderCart();
+      openDrawer();
+    });
+  });
+
+  function renderCart(){
+    cartCountEl.textContent = cart.length;
+    if(cart.length === 0){
+      drawerItems.innerHTML = '';
+      drawerItems.appendChild(cartEmptyMsg);
+      cartEmptyMsg.style.display = 'block';
+      cartTotalEl.textContent = '$0';
+      return;
+    }
+    cartEmptyMsg.style.display = 'none';
+    drawerItems.innerHTML = '';
+    let total = 0;
+    cart.forEach((item, idx)=>{
+      total += item.price;
+      const row = document.createElement('div');
+      row.className = 'cart-item';
+      row.innerHTML = `
+        <div>
+          <div class="ci-name">${item.plan}</div>
+          <div class="ci-meta">${item.subject}</div>
+          <button class="remove" data-idx="${idx}">Remove</button>
+        </div>
+        <div class="ci-name">$${item.price}</div>
+      `;
+      drawerItems.appendChild(row);
+    });
+    cartTotalEl.textContent = '$' + total;
+    drawerItems.querySelectorAll('.remove').forEach(r=>{
+      r.addEventListener('click', (e)=>{
+        const i = parseInt(e.target.dataset.idx, 10);
+        cart.splice(i,1);
+        renderCart();
+      });
+    });
+  }
+
+  checkoutBtn.addEventListener('click', ()=>{
+    if(cart.length === 0) return;
+    checkoutFormBox.classList.add('open');
+    checkoutBtn.style.display = 'none';
+  });
+
+  document.getElementById('coSubmit').addEventListener('click', (e)=>{
+    e.preventDefault();
+    const name = document.getElementById('coName').value.trim();
+    const email = document.getElementById('coEmail').value.trim();
+    const phone = document.getElementById('coPhone').value.trim();
+    if(!name || !email || !phone){ alert('Please fill in your name, email, and phone.'); return; }
+    drawerItems.innerHTML = `<div class="cart-empty" style="padding-top:40px;">
+      <div style="font-family:'Fraunces',serif;font-size:19px;color:var(--navy);margin-bottom:10px;">Thanks, ${name}!</div>
+      Your order request has been received. We'll email <b>${email}</b> an invoice and secure payment link shortly, and may call ${phone} to confirm scheduling.
+    </div>`;
+    cartTotalEl.textContent = '$0';
+    cartCountEl.textContent = '0';
+    cart = [];
+    checkoutFormBox.classList.remove('open');
+  });
+
+  // ---------------- Booking form ----------------
+  document.getElementById('bookForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    document.getElementById('formFields').style.display = 'none';
+    document.getElementById('formSuccess').style.display = 'block';
+  });
+</script>
+</body>
+</html>
